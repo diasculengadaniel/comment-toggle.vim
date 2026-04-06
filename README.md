@@ -14,5 +14,5 @@ Using [vim-plug](https://github.com/junegunn/vim-plug):
 
 ```vim
 call plug#begin()
-    Plug 'YOUR-USERNAME/comment-toggle.vim'
+    Plug 'diasculengadaniel/comment-toggle.vim'
 call plug#end()
