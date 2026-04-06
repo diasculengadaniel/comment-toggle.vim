@@ -1,0 +1,32 @@
+*comment-toggle.txt*    A Vim plugin for toggling code comments
+
+INTRODUCTION~
+    Comment Toggle is a Vim plugin to comment and uncomment lines
+    or blocks of code, automatically detecting the appropriate style
+    based on the 'filetype'.
+
+USAGE~
+    Visual mode:
+        <leader>t   Comments or uncomments the selected block.
+        If the language supports it, multi-line selections will
+        be wrapped in a block comment (e.g., /* ... */).
+
+    Normal mode:
+        <leader>t   Comments or uncomments the current line.
+
+INSTALLATION~
+    Using vim-plug:
+        call plug#begin()
+            Plug 'diasculengadaniel/comment-toggle.vim'
+        call plug#end()
+
+    Then run:
+        :PlugInstall
+
+UPDATING~
+    Run:
+        :PlugUpdate
+
+LICENSE~
+    MIT License
+
